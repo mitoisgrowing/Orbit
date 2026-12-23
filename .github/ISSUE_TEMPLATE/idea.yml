@@ -1,0 +1,15 @@
+name: Proponer una mejora · Feature request
+description: Cuéntanos qué te gustaría poder hacer en Orbit.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: ¿Qué te gustaría hacer? / What would you like to do?
+      description: Describe una situación concreta. No incluyas información privada.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Cómo lo imaginas en Orbit? / How would it work?

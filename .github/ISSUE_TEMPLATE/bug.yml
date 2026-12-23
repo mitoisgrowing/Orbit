@@ -1,0 +1,23 @@
+name: Avisar de un fallo · Bug report
+description: Ayúdanos a reproducir un problema de Orbit.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Este informe es público. Oculta datos personales, rutas, IP y códigos de sala. Please remove private information.
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Pasos para reproducirlo / Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Resultado real y esperado / Actual and expected behavior
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Windows y de Orbit / Windows and Orbit version
